@@ -1,0 +1,76 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# TensorBoard Logs
+# =========================
+tb_logs/
+runs/
+
+# =========================
+# Training Checkpoints
+# =========================
+checkpoints/
+
+# =========================
+# Saved RL Models
+# =========================
+*.pth
+*.pt
+*.ckpt
+
+# Stable-Baselines Models
+ppo_sb3_model.zip
+recurrent_ppo_bead.zip
+sac_bead_model.zip
+
+# Custom PPO Models
+ppo_agent.npz
+
+# =========================
+# Generated Evaluation Files
+# =========================
+*_detected_preview.png
+training_metrics.png
+
+# =========================
+# Temporary Files
+# =========================
+tempCodeRunnerFile.py
+*.tmp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Profiling / Logs
+# =========================
+*.log
+*.prof
+.prof

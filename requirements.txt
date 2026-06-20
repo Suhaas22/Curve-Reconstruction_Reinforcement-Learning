@@ -1,0 +1,5 @@
+numpy>=1.21.0
+opencv-python>=4.5.0
+panda3d>=1.10.0
+gymnasium>=0.26.0
+matplotlib>=3.5.0
